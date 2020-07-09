@@ -11,8 +11,15 @@ Jetson-IOを用いてSPI1を有効化する方法を紹介します。
 L4Tのバージョンについては以下のコマンドで確認することができます。
 
 ```sh
-$ $ head -n1 /etc/nv_tegra_release | sed -E "s/# (R[0-9]*) .*REVISION: ([0-9\.]*),.*/\1.\2/g"
+$ head -n1 /etc/nv_tegra_release | sed -E "s/# (R[0-9]*) .*REVISION: ([0-9\.]*),.*/\1.\2/g"
 ```
+
+例）
+```sh
+$ head -n1 /etc/nv_tegra_release | sed -E "s/# (R[0-9]*) .*REVISION: ([0-9\.]*),.*/\1.\2/g"
+R32.4.3
+```
+
 
 ## Jetson-IOの起動
 
